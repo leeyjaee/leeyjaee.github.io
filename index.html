@@ -7,7 +7,7 @@
 <title>LEE YONG JAE · Space Design Portfolio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;500&display=swap">
 <style>
-:root{--bg:#fff;--ink:#222;--mid:#8d8d8d;--line:#d9d9d7;--soft:#f3f3f2;--bar:rgba(255,255,255,.94);box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--fs-body:10pt;--fs-label:12pt;--fs-zone:17pt}
+:root{--pw:min(1125px,calc((100vh - 104px)*1.4132),100%);--bg:#fff;--ink:#222;--mid:#8d8d8d;--line:#d9d9d7;--soft:#f3f3f2;--bar:rgba(255,255,255,.94);box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--fs-body:10pt;--fs-label:12pt;--fs-zone:17pt}
 
 :root[data-theme="dark"]{--bg:#121212;--ink:#e9e9e7;--mid:#8f8f8f;--line:#333;--soft:#1c1c1c;--bar:rgba(18,18,18,.94)}
 *{box-sizing:border-box;margin:0}
@@ -24,7 +24,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:30;background:linear-gradient
 .wk{position:absolute;right:24px;top:100%;width:min(460px,calc(100vw - 32px));background:#1d1e20;color:#f2f2f0;border:1px solid #000;display:none;padding:8px 0}.wk.on{display:block}
 .wk a{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:12px 20px;align-items:baseline}.wk a:hover{background:#2a2b2e}
 .wk a b{font:500 9pt "Helvetica Neue",Arial,sans-serif;color:var(--mid)}.wk a span{font:300 13pt "Noto Serif KR",serif}.wk a small{grid-column:2;color:var(--mid);font:400 8.5pt "Helvetica Neue",Arial,sans-serif}
-.pgw{max-width:1680px;margin:0 auto}
+.pgw{max-width:var(--pw);margin:0 auto}
 .pg{position:relative;aspect-ratio:1190.25/842.25;background:#fff}
 .pg img.s{display:block;width:100%;height:100%;opacity:0;transition:opacity .4s}.pg.ok img.s{opacity:1}
 .sec{padding:96px 0;border-top:1px solid var(--line)}#app.hm{display:flex;flex-direction:column}#app.hm>.pgw{width:100%}#app.hm #profile{order:1}#app.hm #video{order:2}#app.hm #work{order:3}
@@ -46,7 +46,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:30;background:linear-gradient
 .pf .ct{grid-column:1/7;border-top:1px solid var(--line);padding-top:28px;margin-top:20px}.pf .ct .row{grid-template-columns:110px 1fr;font-family:"Helvetica Neue",Arial,sans-serif;font-size:10pt}
 .pf .rb{grid-column:7/13;border-top:1px solid var(--line);padding-top:28px;margin-top:20px;display:grid;grid-template-columns:1fr auto;gap:24px}.pf .sk{font-size:9.5pt;line-height:2.2;min-width:140px}
 /* project */
-.band .bc{position:absolute;left:0;top:30.7%;width:30.5%;height:46.8%;object-fit:cover;z-index:2}.arrs{position:sticky;top:50vh;height:0;z-index:6}.arrs .arr{all:unset;cursor:pointer;position:absolute;top:-28px;width:56px;height:56px;border-radius:50%;background:rgba(20,21,23,.55);color:#fff;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);box-shadow:0 6px 22px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;font:300 24pt/1 "Helvetica Neue",Arial,sans-serif;transition:background .2s,color .2s}.arrs .arr.l{left:16px}.arrs .arr.r{right:16px}.arrs .arr:hover{background:rgba(20,21,23,.85);color:#fff}.arrs .arr:focus-visible{outline:2px solid #fff;outline-offset:2px}body .pill{background:rgba(20,21,23,.62);color:#fff;border-color:rgba(255,255,255,.2)}body .pill button{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#fff}body .pill button:hover{background:rgba(255,255,255,.22);color:#fff}.arrs .arr[disabled]{opacity:.2;pointer-events:none}.band{position:relative;aspect-ratio:1190.25/404;overflow:hidden;background:#fff;margin-top:4px}
+.band .bc{position:absolute;left:0;top:30.7%;width:30.5%;height:46.8%;object-fit:cover;z-index:2}.arrs{position:sticky;top:50vh;height:0;z-index:6}.arrs .arr{all:unset;cursor:pointer;position:absolute;top:-28px;width:56px;height:56px;border-radius:50%;background:rgba(20,21,23,.55);color:#fff;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);box-shadow:0 6px 22px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;font:300 24pt/1 "Helvetica Neue",Arial,sans-serif;transition:background .2s,color .2s}.arrs .arr.l{left:16px}.arrs .arr.r{right:16px}.arrs .arr:hover{background:rgba(20,21,23,.85);color:#fff}.arrs .arr:focus-visible{outline:2px solid #fff;outline-offset:2px}body .pill{background:rgba(20,21,23,.62);color:#fff;border-color:rgba(255,255,255,.2)}body .pill button{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#fff}body .pill button:hover{background:rgba(255,255,255,.22);color:#fff}.arrs .arr[disabled]{opacity:.2;pointer-events:none}.band{position:relative;aspect-ratio:1190.25/404;overflow:hidden;background:#fff;margin:4px auto 0;max-width:var(--pw)}
 .band .pg{position:absolute;left:0;width:100%;height:208.4%;top:-25%;aspect-ratio:auto}.band .pg img.s{height:100%}
 .meta{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid var(--line);padding:24px 0 80px;margin-top:24px}
 .meta .l b{display:block;font:400 11pt "Helvetica Neue",Arial,sans-serif}.meta .l span{font:300 9pt "Helvetica Neue",Arial,sans-serif;color:var(--mid)}.meta h4{font:400 var(--fs-label) "Helvetica Neue",Arial,sans-serif;margin-bottom:22px}
