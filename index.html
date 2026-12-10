@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%90%3C/text%3E%3C/svg%3E">
-<meta name="description" content="LEE YONG JAE — Space Design Portfolio. 적연 · ON FLOW · 잔향 · ORBITUS">
+<meta name="description" content="LEE YONG JAE — Space Design Portfolio. 적연 · ON FLOW · 잔형 · ORBITUS">
 <meta property="og:title" content="LEE YONG JAE · Space Design Portfolio">
 <meta property="og:type" content="website">
 <title>LEE YONG JAE · Space Design Portfolio</title>
@@ -105,6 +105,33 @@ footer{padding:30px 0 60px;border-top:1px solid var(--line);font:400 9.5pt "Helv
 .prof{background:#fff;position:relative}.prof .pimg{display:block;width:100%;height:auto}
 .ig{position:absolute;left:17.4%;top:82%;width:10.8%;height:3.5%;border-radius:3px;transition:background .2s,box-shadow .2s}.ig:hover,.ig:focus-visible{background:rgba(20,21,23,.07);box-shadow:0 0 0 2px rgba(20,21,23,.6);outline:none}
 .ig::after{content:attr(data-l);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;background:#17181a;color:#fff;font:500 9pt "Helvetica Neue",Arial,sans-serif;padding:3px 10px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .2s}.ig:hover::after,.ig:focus-visible::after{opacity:1}
+.proc{position:relative;background:#f3f3f2}
+.proc .pgw.pp{box-shadow:0 0 0 1px #e3e3e1,0 22px 60px rgba(0,0,0,.07)}
+.proc .chap .w{max-width:var(--pw);padding-left:20px;padding-right:20px}
+.rl,.rr{position:absolute;top:0;bottom:0;width:calc((100% - var(--pw))/2);z-index:2}.rl{left:0}.rr{right:0}
+.rs{position:sticky;top:132px;padding:0 20px 0 30px}.rr .rs{padding:0 30px 0 22px}
+.rk{font:500 9pt "Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;color:#8d8d8d}
+.rt{font:300 15pt/1.3 "Noto Serif KR",serif;margin:8px 0 22px}
+.rnv{display:grid;gap:4px}.rnv a{display:flex;gap:10px;align-items:baseline;font:400 10pt "Helvetica Neue",Arial,sans-serif;color:#8d8d8d;padding:5px 0 5px 10px;margin-left:-12px;border-left:2px solid transparent;transition:color .2s,border-color .2s}.rnv a b{font-weight:400;font-size:8.5pt;color:#b4b4b2}.rnv a:hover,.rnv a.on{color:#222;border-color:#222}
+.rr dl{margin:14px 0 22px}.rr dt{font:500 8.5pt "Helvetica Neue",Arial,sans-serif;letter-spacing:.1em;color:#8d8d8d;margin-top:12px}.rr dd{font:400 10pt/1.55 "Noto Sans KR","Helvetica Neue",sans-serif;color:#222;margin:2px 0 0}
+.rp{width:2px;height:120px;background:#d9d9d7;position:relative;margin-top:8px}.rp i{position:absolute;left:0;top:0;width:100%;height:0;background:#222}
+.rw{all:unset;cursor:pointer;font:500 9pt "Helvetica Neue",Arial,sans-serif;color:#222;border:1px solid #cfcfcd;border-radius:99px;padding:4px 14px;margin-left:12px;white-space:nowrap}.rw:hover{background:#222;color:#fff}.rw:focus-visible{outline:2px solid #222;outline-offset:2px}
+html.wide{--pw:min(1680px,100%)}html.wide .pgw.sw{max-width:min(1680px,calc(100vw - 160px))}html.wide .rl,html.wide .rr{display:none}
+@media(max-width:1099px){.rl,.rr,.rw{display:none}}
+@media(max-width:760px){
+.pgw.pp,.pgw .pg.big{min-width:0;max-width:100%}
+.track .pg{flex:0 0 94%;min-width:0}.track .pg:last-child{margin-right:6%}
+.pgw.sw{max-width:100%}.arrs{display:none}
+.rhd{grid-template-columns:1fr}.ctl{justify-content:flex-start}.rd{padding-top:44px}
+.chap .cd{display:none}.chap .w{padding-top:20px;padding-bottom:16px}.chap .cn,.cn2{font-size:21pt}.chap h3{font-size:17pt}
+.sub .tl{display:none}.sub .w{justify-content:flex-start}
+.film button{flex-basis:96px}.film span{font-size:9pt}
+header{padding-left:12px;padding-right:12px}.brand{font-size:10pt}.nav>a,.nav>button{padding:8px 8px;font-size:10.5pt}
+#lb img{width:320vw}#grid{padding:76px 16px 32px}
+.next{padding:64px 0}.meta{padding-bottom:44px}
+.pill{bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+.band{margin-top:0}
+}
 </style></head><body>
 <header><a class="brand" href="#"><i>PORTFOLIO</i>LEE YONG JAE</a><div class="nav"><a href="#profile">Profile</a><a href="#video">Video</a><button id="wkb" type="button" aria-expanded="false" aria-controls="wk">Work</button></div>
 <div class="wk" id="wk"><a href="#p1"><b>01</b><span>적연 寂然</span><small>Complex cultural space</small></a><a href="#p2"><b>02</b><span>ON FLOW</span><small>Café space design</small></a><a href="#p3"><b>03</b><span>잔형 殘形</span><small>Exhibition renovation design</small></a><a href="#p4"><b>04</b><span>ORBITUS</span><small>Exhibition space design</small></a></div></header>
@@ -141,7 +168,8 @@ var q=[],busy=0;
 async function pump(){if(busy||!q.length)return;busy=1;var el=q.shift();try{var u=await build(+el.dataset.i);var im=el.querySelector('img.s');im.onload=function(){el.classList.add('ok')};im.src=u}catch(x){}busy=0;pump()}
 function want(el){if(el.dataset.q)return;el.dataset.q=1;q.push(el);pump()}
 var pill=document.getElementById('pill');
-function wire(){
+function wire(){[].forEach.call(document.querySelectorAll('.rw'),function(b){b.textContent=document.documentElement.classList.contains('wide')?'Fit ↔':'Wide ↔';b.onclick=function(){var w=document.documentElement.classList.toggle('wide');b.textContent=w?'Fit ↔':'Wide ↔';b.setAttribute('aria-pressed',w)}});
+ var pr=document.querySelector('.proc'),pb=pr&&pr.querySelector('.rp i');if(pr&&pb){var up2=function(){var r=pr.getBoundingClientRect(),v=Math.max(0,Math.min(1,(innerHeight*.5-r.top)/r.height));pb.style.height=(v*100)+'%'};addEventListener('scroll',up2,{passive:true});up2()}
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;if(t.classList.contains('track'))t.querySelectorAll('.pg').forEach(want);else want(t)}})},{rootMargin:'1400px 0px'});
  [].forEach.call(document.querySelectorAll('.pg:not(.track .pg),.track'),function(x){io.observe(x)});
  var tr=document.querySelector('.track'),pillOn=0;
@@ -163,7 +191,7 @@ function wire(){
  if(vp)vp.querySelector('button').addEventListener('click',function(){var bad=0;function vi(){bad=1}document.addEventListener('securitypolicyviolation',vi,{once:true});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+VID+'?autoplay=1&rel=0';f.title='영상 포트폴리오';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';vp.appendChild(f);
   setTimeout(function(){document.removeEventListener('securitypolicyviolation',vi);if(bad){f.remove();document.getElementById('vmsg').style.display='inline';window.open('https://youtu.be/'+VID,'_blank','noopener')}else vp.querySelector('button').style.display='none'},900)});
  var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});[].forEach.call(document.querySelectorAll('.rv'),function(x){rio.observe(x)});
- var links=[].slice.call(document.querySelectorAll('.sub nav a'));
+ var links=[].slice.call(document.querySelectorAll('.sub nav a,.rnv a'));
  if(links.length){var pid=location.hash.slice(1).split('-')[0],so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',e.target.id===pid+'-'+a.dataset.t)})})},{rootMargin:'-30% 0px -60% 0px'});links.forEach(function(a){var t=document.getElementById(pid+'-'+a.dataset.t);if(t)so.observe(t)})}}
 var cur='';
 function route(){var h=location.hash.slice(1),m=h.match(/^(p[1-4])(?:-(\w+))?$/),wk=document.getElementById('wk');wk.classList.remove('on');var key=m?m[1]:'home';
@@ -177,6 +205,8 @@ var lb=document.getElementById('lb'),li=lb.querySelector('img');
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classList.remove('on');document.getElementById('grid').classList.remove('on');document.getElementById('wk').classList.remove('on')}});
 app.addEventListener('click',function(e){var p=e.target.closest('.pg:not(.band .pg)');if(!p||e.target.closest('.card,.zh,.cv'))return;var tr=p.closest('.track');if(tr&&tr._d)return;var im=p.querySelector('img.s');if(!im||!im.src)return;li.src=im.src;lb.classList.add('on');lb.scrollTop=0});
 lb.addEventListener('click',function(){lb.classList.remove('on')});
+var SITE={p1:'서울 마포구 합정동 131-2',p2:'37-1, Jeungga-ro, Seodaemun-gu, Seoul',p3:'서울 중구 세종대로 119 · 서울도시건축전시관',p4:'서울 종로구 효자로9길 18-2'};
+function rails(p){return '<aside class="rl" aria-label="프로젝트 목차"><div class="rs"><div class="rk">'+p.no+' / 04</div><div class="rt">[ '+E(p.t)+' ]</div><nav class="rnv">'+p.secs.map(function(s,k){return '<a href="#'+p.id+'-'+s[0]+'" data-t="'+s[0]+'"><b>'+('0'+(k+1)).slice(-2)+'</b>'+s[1]+'</a>'}).join('')+'<a href="#'+p.id+'-renders" data-t="renders"><b>'+('0'+(p.secs.length+1)).slice(-2)+'</b>Project</a></nav></div></aside><aside class="rr" aria-label="프로젝트 정보"><div class="rs"><div class="rk">PROJECT INFO</div><dl><dt>Type</dt><dd>'+E(p.en)+'</dd><dt>Site</dt><dd>'+E(SITE[p.id])+'</dd></dl><div class="rp"><i></i></div></div></aside>'}
 function cover(){return '<section class="cv" id="top"><div class="cvo"><div class="pg cvh" data-i="1"><img class="s" alt="PORTFOLIO · SPACE DESIGN · LEE YONG JAE" decoding="async" draggable="false"></div><div class="pg cvi" data-i="1"><img class="s" alt="PORTFOLIO" decoding="async" draggable="false"></div></div></section>'}
 function cvfx(){var c=document.querySelector('.cv'),i=c&&c.querySelector('.cvi img.s');if(!c||!i||matchMedia('(prefers-reduced-motion:reduce)').matches)return;c.addEventListener('mousemove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;i.style.transform='translate('+(-x*18)+'px,'+(-y*9)+'px) scale(1.035)'});c.addEventListener('mouseleave',function(){i.style.transform=''})}
 app.addEventListener('click',function(e){var z=e.target.closest('.zh');if(!z)return;var tr=document.querySelector('.track');if(!tr||!tr._go)return;var k=+z.dataset.k;document.getElementById(cur+'-renders').scrollIntoView();setTimeout(function(){tr._go(k)},450)});
